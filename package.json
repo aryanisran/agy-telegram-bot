@@ -1,0 +1,34 @@
+{
+  "name": "agy-telegram-bot",
+  "version": "1.0.0",
+  "description": "Zero-dependency, fail-closed Node.js Telegram bot for securely prompting the Antigravity CLI (agy)",
+  "type": "module",
+  "license": "MIT",
+  "author": "Aryan bin Mohamed Isran",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aryanisran/agy-telegram-bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aryanisran/agy-telegram-bot/issues"
+  },
+  "homepage": "https://github.com/aryanisran/agy-telegram-bot#readme",
+  "keywords": [
+    "antigravity",
+    "agy",
+    "telegram",
+    "telegram-bot",
+    "cli",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "whoami": "node src/index.js --whoami",
+    "check": "node src/index.js --check",
+    "test": "node --test"
+  }
+}
